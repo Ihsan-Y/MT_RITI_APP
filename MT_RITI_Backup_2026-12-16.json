@@ -1,0 +1,718 @@
+{
+  "tanks": [
+    {
+      "id": "cargo_1",
+      "name": "COT 1P",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_2",
+      "name": "COT 1S",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_3",
+      "name": "COT 2P",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_4",
+      "name": "COT 2S",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_5",
+      "name": "COT 3P",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_6",
+      "name": "COT 3S",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_7",
+      "name": "COT 4P",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_8",
+      "name": "COT 4S",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_9",
+      "name": "COT 5P",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_10",
+      "name": "COT 5S",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_11",
+      "name": "COT 6P",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_12",
+      "name": "COT 6S",
+      "category": "Cargo",
+      "cargo": "Cargo Oil",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_13",
+      "name": "SLOP P",
+      "category": "Cargo",
+      "cargo": "Slops",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "cargo_14",
+      "name": "SLOP S",
+      "category": "Cargo",
+      "cargo": "Slops",
+      "type": "Ullage",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_1",
+      "name": "WBT 1P",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_2",
+      "name": "WBT 1S",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_3",
+      "name": "WBT 2P",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_4",
+      "name": "WBT 2S",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_5",
+      "name": "WBT 3P",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_6",
+      "name": "WBT 3S",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_7",
+      "name": "WBT 4P",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_8",
+      "name": "WBT 4S",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_9",
+      "name": "WBT 5P",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_10",
+      "name": "WBT 5S",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_11",
+      "name": "WBT 6P",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_12",
+      "name": "WBT 6S",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_13",
+      "name": "FPT",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "ballast_14",
+      "name": "APT",
+      "category": "Ballast",
+      "cargo": "Sea Water Ballast",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "bunker_1",
+      "name": "HFO STOR P",
+      "category": "Bunker",
+      "cargo": "Heavy Fuel Oil",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "bunker_2",
+      "name": "HFO STOR S",
+      "category": "Bunker",
+      "cargo": "Heavy Fuel Oil",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "bunker_3",
+      "name": "HFO SETT P",
+      "category": "Bunker",
+      "cargo": "Heavy Fuel Oil",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "bunker_4",
+      "name": "HFO SERV 1",
+      "category": "Bunker",
+      "cargo": "Heavy Fuel Oil",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "bunker_5",
+      "name": "HFO SERV 2",
+      "category": "Bunker",
+      "cargo": "Heavy Fuel Oil",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "bunker_6",
+      "name": "DO STOR",
+      "category": "Bunker",
+      "cargo": "Diesel Oil",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "bunker_7",
+      "name": "DO SERV",
+      "category": "Bunker",
+      "cargo": "Diesel Oil",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "lub_1",
+      "name": "ME LO STOR P",
+      "category": "Lub Oil",
+      "cargo": "Lubricating Oil / Sludge",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "lub_2",
+      "name": "AE LO STOR P",
+      "category": "Lub Oil",
+      "cargo": "Lubricating Oil / Sludge",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "lub_3",
+      "name": "CYL LUB OIL STOR",
+      "category": "Lub Oil",
+      "cargo": "Lubricating Oil / Sludge",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "lub_4",
+      "name": "ME LO CIRC",
+      "category": "Lub Oil",
+      "cargo": "Lubricating Oil / Sludge",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "lub_5",
+      "name": "ME LO Drain",
+      "category": "Lub Oil",
+      "cargo": "Lubricating Oil / Sludge",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "lub_6",
+      "name": "AE LO Drain P",
+      "category": "Lub Oil",
+      "cargo": "Lubricating Oil / Sludge",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "lub_7",
+      "name": "STERN TUBE LUB OIL Drain",
+      "category": "Lub Oil",
+      "cargo": "Lubricating Oil / Sludge",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "lub_8",
+      "name": "Seperator Sludge",
+      "category": "Lub Oil",
+      "cargo": "Lubricating Oil / Sludge",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "fw_1",
+      "name": "Feed Water S",
+      "category": "Fresh Water",
+      "cargo": "Fresh Water",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "fw_2",
+      "name": "Fresh Water S",
+      "category": "Fresh Water",
+      "cargo": "Fresh Water",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "fw_3",
+      "name": "Bilge Water S",
+      "category": "Fresh Water",
+      "cargo": "Bilge Water",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "other_1",
+      "name": "VOID FWD TOP",
+      "category": "Other Spaces",
+      "cargo": "Void Space",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    },
+    {
+      "id": "other_2",
+      "name": "VOID FWD BOTTOM",
+      "category": "Other Spaces",
+      "cargo": "Void Space",
+      "type": "Sounding",
+      "measureUnit": "cm",
+      "volumeUnit": "m³"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_1797409129912",
+      "tankId": "cargo_1",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 412,
+      "volume": 9289,
+      "note": ""
+    },
+    {
+      "id": "log_1797409190547",
+      "tankId": "cargo_2",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 315,
+      "volume": 9747,
+      "note": ""
+    },
+    {
+      "id": "log_1797409254233",
+      "tankId": "cargo_3",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 381,
+      "volume": 13669.4,
+      "note": ""
+    },
+    {
+      "id": "log_1797409291431",
+      "tankId": "cargo_4",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 326,
+      "volume": 13983.9,
+      "note": ""
+    },
+    {
+      "id": "log_1797409315677",
+      "tankId": "cargo_5",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 280,
+      "volume": 14668,
+      "note": ""
+    },
+    {
+      "id": "log_1797409348131",
+      "tankId": "cargo_6",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 266,
+      "volume": 14630,
+      "note": ""
+    },
+    {
+      "id": "log_1797409382168",
+      "tankId": "cargo_7",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 267,
+      "volume": 14728.6,
+      "note": ""
+    },
+    {
+      "id": "log_1797409411047",
+      "tankId": "cargo_8",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 250,
+      "volume": 14752,
+      "note": ""
+    },
+    {
+      "id": "log_1797409462913",
+      "tankId": "cargo_9",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 255,
+      "volume": 14818.4,
+      "note": ""
+    },
+    {
+      "id": "log_1797409484095",
+      "tankId": "cargo_10",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 218,
+      "volume": 15009,
+      "note": ""
+    },
+    {
+      "id": "log_1797409523400",
+      "tankId": "cargo_11",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 258,
+      "volume": 13983.2,
+      "note": ""
+    },
+    {
+      "id": "log_1797409553645",
+      "tankId": "cargo_12",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 212,
+      "volume": 13985.81,
+      "note": ""
+    },
+    {
+      "id": "log_1797409584297",
+      "tankId": "cargo_13",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 316,
+      "volume": 2899.45,
+      "note": ""
+    },
+    {
+      "id": "log_1797409610110",
+      "tankId": "cargo_14",
+      "date": "2026-11-30",
+      "shift": "Spot Check",
+      "time": "08:00",
+      "measurement": 325,
+      "volume": 2881.23,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_0",
+      "tankId": "cargo_1",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 409,
+      "volume": 9306,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_1",
+      "tankId": "cargo_2",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 314,
+      "volume": 9753,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_2",
+      "tankId": "cargo_3",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 379,
+      "volume": 13686,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_3",
+      "tankId": "cargo_4",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 353,
+      "volume": 13782,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_4",
+      "tankId": "cargo_5",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 279,
+      "volume": 14676,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_5",
+      "tankId": "cargo_6",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 262,
+      "volume": 14661,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_6",
+      "tankId": "cargo_7",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 265,
+      "volume": 14746,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_7",
+      "tankId": "cargo_8",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 245,
+      "volume": 14790,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_8",
+      "tankId": "cargo_9",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 229,
+      "volume": 15023,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_9",
+      "tankId": "cargo_10",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 209,
+      "volume": 15078,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_10",
+      "tankId": "cargo_11",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 257,
+      "volume": 13995,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_11",
+      "tankId": "cargo_12",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 209,
+      "volume": 14247,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_12",
+      "tankId": "cargo_13",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 322,
+      "volume": 2889.2,
+      "note": ""
+    },
+    {
+      "id": "log_batch_1797409957357_13",
+      "tankId": "cargo_14",
+      "date": "2026-12-15",
+      "shift": "1st Shift (AM)",
+      "time": "08:00",
+      "measurement": 318,
+      "volume": 2893.85,
+      "note": ""
+    }
+  ]
+}
